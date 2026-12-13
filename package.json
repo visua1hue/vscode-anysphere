@@ -1,0 +1,36 @@
+{
+  "name": "vscode-anysphere",
+  "displayName": "Anysphere Code",
+  "description": "Cursor's Anysphere theme for VS Code",
+  "version": "0.1.0",
+  "publisher": "visua1hue",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/visua1hue/vscode-anysphere"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "anysphere",
+    "cursor",
+    "color theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "Anysphere",
+        "label": "Anysphere Code",
+        "uiTheme": "vs-dark",
+        "path": "./vscode/anysphere.json"
+      }
+    ]
+  }
+}
