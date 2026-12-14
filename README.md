@@ -1,6 +1,6 @@
 # Anysphere Code
 
-Cursor's Anysphere theme for [VS Code](https://code.visualstudio.com), reworked with a near-black background and muted grays.
+Custom Anysphere theme for [VS Code](https://code.visualstudio.com), reworked with a near-black background and muted grays.
 
 ## Install
 
